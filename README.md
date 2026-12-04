@@ -1,51 +1,59 @@
-## Hi there 👋, I'm Thanh-Tai Duong
-🌱 I hold a Ph.D. in Nuclear Physics, where my research was focused on validating new radiation therapy techniques, specifically JO-IMRT, using Monte Carlo simulation and measurement, with an emphasis on translating this technique into clinical practice ([Duong et al. Physica Medica 2017](https://doi.org/10.1016/j.ejmp.2017.05.059); [Duong et al. Reports of Practical Oncology and Radiotherapy 2019](https://doi.org/10.1016/j.rpor.2018.11.004)). **Notably**, my doctoral research contributed to improved treatment approaches for numerous head and neck cancer patients.
+<div align="center">
 
-:earth_americas:I have over 11 years of extensive cross-functional experience, working as **a medical physicist** at Dong Nai General Hospital :hospital:. My roles included but were not limited to performing daily, weekly, and monthly quality assurance on Siemens LINAC and CT scanners, conducting CT simulation, planning for Brachytherapy and External Beam Radiation Therapy including 3D-CRT, IMRT, and VMAT, patient-specific QA for using an Ion Chamber, MapCheck2, and Octavius 4D, operating a LINAC to deliver treatment plans, oversight of special treatment procedures. In addition, I have been well trained on medical physics by the International Centre for Theoretical Physics (ICTP, Italy), Hokkaido University (Japan), and the International Atomic Energy Agency (Malaysia), and the prominent Hospital in Vietnam.
+# Thanh-Tai Duong, Ph.D.
 
-🔭 Beyond working at Dong Nai General Hospital, I have been actively involved in installing the first Halcyon in Vietnam and starting a new radiation therapy department at Shingmark Hospital since 2019. Subsequently, I became more familiar and experienced with the system selection, installation, and commissioning a Halcyon LINAC ([Duong et al. Nuclear Science and Engineering 2024](https://doi.org/10.1080/00295639.2024.2366733)). I consequently acquired a great deal of expertise in nuclear medicine, radiation therapy, and medical imaging. Until now, I still keep supporting them by introducing my medical physics students to work there as well as researching and consulting them to develop the department ([Duong et al. Frontiers in Oncology 2023](https://doi.org/10.3389/fonc.2023.1259416))
-.
+**Therapeutic Medical Physicist · Researcher · Associate Editor (*Medical Physics*)**  
+Iowa-Licensed Medical Physicist (`RTH10115`) · AMP (Brachytherapy) · EB-1A · Spencer, Iowa, USA
 
-:apple: In 2020, I shifted my career focus to academia by joining HCMC University of Technology and Education, driven by a passion for research and teaching. Here I took on the duties of overseeing Criterion 5 in the **AUN-QA evaluation** (ASEAN institution Network-Quality Assurance) and creating the curriculum for biomedical imaging technology at the institution. My teaching responsibilities included courses in biomedical imaging technology and image processing. Additionally, I have supervised undergraduate students for their theses, guiding them in their academic and research pursuits.
+[![Website](https://img.shields.io/badge/Website-thanhtaiduong.com-1B365D?style=flat-square&logo=googlechrome&logoColor=white)](https://thanhtaiduong.com)
+[![ORCID](https://img.shields.io/badge/ORCID-0000--0001--7276--8105-A6CE39?style=flat-square&logo=orcid&logoColor=white)](https://orcid.org/0000-0001-7276-8105)
+[![Google Scholar](https://img.shields.io/badge/Google_Scholar-Profile-4285F4?style=flat-square&logo=googlescholar&logoColor=white)](https://scholar.google.com/citations?hl=en&user=D_fwrx4AAAAJ)
+[![Scopus](https://img.shields.io/badge/Scopus-57194330291-E9711C?style=flat-square&logo=scopus&logoColor=white)](https://www.scopus.com/authid/detail.uri?authorId=57194330291)
+[![ResearchGate](https://img.shields.io/badge/ResearchGate-Profile-00CCBB?style=flat-square&logo=researchgate&logoColor=white)](https://www.researchgate.net/profile/Thanh-Tai-Duong)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-drduongthanhtai-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/drduongthanhtai/)
 
-⚡Currently, I am working as a **Postdoctoral Associate** at Western University, Canada :100:. My project is personalized dosimetry in targeted radionuclide therapy, focusing on predicting absorbed doses in prostate cancer treated by <sup>177</sup>Lu-PSMA, using the **Monte Carlo simulation**. My long-term goal is to become a qualified medical physicist and toward an ABR certification to work as a researcher and to work in the clinic.
-
-
-## Connect with me 💬 
-
-
-[![Google Sites](https://img.shields.io/badge/-Google%20Sites-4285F4?style=flat-square&logo=Google%20Sites&logoColor=white)](https://sites.google.com/view/drduongthanhtai/home)
-[![GitHub](https://img.shields.io/badge/-GitHub-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/thanhtaiphys)
-[![ORCID](https://img.shields.io/badge/-ORCID-A6CE39?style=flat-square&logo=ORCID&logoColor=white)](https://orcid.org/0000-0001-7276-8105)
-[![Google Scholar](https://img.shields.io/badge/-Google%20Scholar-4285F4?style=flat-square&logo=Google%20Scholar&logoColor=white)](https://scholar.google.com/citations?hl=en&user=D_fwrx4AAAAJ&view_op=list_works&sortby=pubdate)
-[![Scopus](https://img.shields.io/badge/-Scopus-00A676?style=flat-square&logo=Scopus&logoColor=white)](https://www.scopus.com/authid/detail.uri?authorId=57194330291)
-[![Web of Science](https://img.shields.io/badge/-Web%20of%20Science-F58025?style=flat-square&logo=Web%20of%20Science&logoColor=white)](https://www.webofscience.com/wos/author/record/U-9445-2018)
-[![LinkedIn](https://img.shields.io/badge/-LinkedIn-0077B5?style=flat-square&logo=LinkedIn&logoColor=white)](https://www.linkedin.com/in/drduongthanhtai/)
-[![ResearchGate](https://img.shields.io/badge/-ResearchGate-00CCBB?style=flat-square&logo=ResearchGate&logoColor=white)](https://www.researchgate.net/profile/Duong-Thanh-Tai-2)
-
-## Languages and Tools
-- **Monte Carlo simulation (EGSnrc, TOPAS, GAMOS)**
-- **Python**
-- **Matlab**
-- **3D-Slicer**
-- **LIFEx**
-## My CV
-- [My CV](https://github.com/thanhtaiphys/Resume/blob/main/TDuong%20CV%20May%202024.pdf)
-<div id="header" align="left">
-  <img src="https://i.giphy.com/media/v1.Y2lkPTc5MGI3NjExa2x3bHpmN2g1MTkyeWF4b3ZiYzcyMGIxbmh2ajNmdTgxdHg3Y3dkOSZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9cw/fvx95jkua5th3YeThr/giphy.gif" width="100"/>
 </div>
 
-<!--
-**thanhtaiphys/thanhtaiphys** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+---
 
-Here are some ideas to get you started:
+### Clinical & Academic Profile
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I am a **Therapeutic Medical Physicist** with **Jaeger Corporation** at **Spencer Hospital (Abben Cancer Center, Iowa)**, collaborative **Research Associate** at **Robarts Research Institute (Western University)**, and **Associate Editor** of *Medical Physics* (AAPM/Wiley). My work bridges clinical radiotherapy physics (Elekta Versa HD / Monaco / MOSAIQ / XVI, Varian Halcyon & TrueBeam, HDR/LDR brachytherapy) with **Monte Carlo dosimetry (`EGSnrc`, `egs_brachy`, `egs_mird`, `TOPAS`)**, **quantitative imaging**, and **personalized ¹⁷⁷Lu-PSMA radiotheranostics**.
+
+- **Scholarly Impact:** **69** peer-reviewed & conference records ([full interactive bibliography](https://thanhtaiduong.com/publications/)) · **ScholarGPS® 2024 Top 1.31%** worldwide in Monte Carlo method productivity (#148 of 14,983) & **Top 9.81%** in Radiation Therapy.
+- **Selected Honors:** **2023 AAPM TACTIC Grand Challenge** (#2 Phase 1, Top 15 overall among 120+ international teams) · **EFOMP Featured Article** (*Physica Medica*, Oct 2026) · **JACMP Top 10 Most-Downloaded 2026 (#9)**.
+- **Editorial & Mentorship Service:** Associate Editor (*Medical Physics*, 2025–2028) · Editor (*J. Radiat. Res. Appl. Sci.*, Elsevier) · Academic Editor (*PLOS ONE*) · Editorial Board (*BPEX*, IOP) · Executive Guest Editor (*Radiation Physics & Chemistry* Special Issue on *AI for Adaptive Radiotherapy*, 2027) · Peer Reviewer across **25+** journals · **AAPM Mentorship Program Mentor** (2022–Present).
+
+---
+
+### Interactive Medical Physics Labs (Live on [thanhtaiduong.com/research](https://thanhtaiduong.com/research/))
+
+| Lab | Published Study | Interactive Exploration |
+| :--- | :--- | :--- |
+| **Lab 01** | *JACMP* 2025 (`e70144`) & 2026 (`e70627`) | [Beyond TG-43: `egs_brachy` MC vs. Water-Based HDR Brachytherapy](https://thanhtaiduong.com/research/#lab-brachy) |
+| **Lab 02** | *RPOR* 2019 (`24:105–114`) | [Small-Field Air-Cavity Dose Re-Buildup in JO-IMRT (EGSnrc vs. CCC)](https://thanhtaiduong.com/research/#lab-aircavity) |
+| **Lab 03** | *JKSUS* 2023 (`102937`) | [1D Gamma Index Radiotherapy QA Explorer (TG-218 & Custom Tolerances)](https://thanhtaiduong.com/research/#lab-gamma) |
+| **Lab 04** | *Frontiers in Oncology* 2025 (`1600821`) | [Personalized ¹⁷⁷Lu-PSMA-617 Dosimetry & Lea–Catcheside BED](https://thanhtaiduong.com/research/#lab-rpt) |
+| **Lab 05** | *JACMP* 2025 (`e70414`) | [Stratified Daily MV-CBCT Imaging Dose, NTCP & Secondary Cancer Risk (EAR)](https://thanhtaiduong.com/research/#lab-cbct) |
+
+---
+
+### Flagship Open-Source Medical Physics Toolkits
+
+| Repository | Focus |
+| :--- | :--- |
+| **[`astro-2026-mim-dose-constraints`](https://github.com/thanhtaiphys/astro-2026-mim-dose-constraints)** | Scenario-specific ASTRO 2026 Appendix E3 dose constraints for MIM 7.4.5 |
+| **[`rt-workforce-planner`](https://github.com/thanhtaiphys/rt-workforce-planner)** | Global Radiotherapy Equipment & Medical Physics Workforce Planner (2025–2045) & IPEM 2017 Calculator |
+| **[`CBCT_Imaging_Analysis`](https://github.com/thanhtaiphys/CBCT_Imaging_Analysis)** | Python NTCP & Schneider OED/EAR modeling toolkit for daily MV-CBCT (*JACMP* 2025 `e70414`) |
+| **[`An-open-Source-Software-for-Calculating-1D-Gamma-Index-in-Radiation-Therapy`](https://github.com/thanhtaiphys/An-open-Source-Software-for-Calculating-1D-Gamma-Index-in-Radiation-Therapy)** | Published open-source 1D Gamma Index verification software (*JKSUS* 2023) |
+| **[`TCP_Parameter_Study`](https://github.com/thanhtaiphys/TCP_Parameter_Study)** | 4D TCP parameter-space radiobiological modeling for rectal cancer radiotherapy |
+| **[`DBSCAN_StepByStep_Analyzer`](https://github.com/thanhtaiphys/DBSCAN_StepByStep_Analyzer)** | Phase-space analyzer for `TOPAS-nBio` microdosimetry simulations |
+| **[`3ddoseReading`](https://github.com/thanhtaiphys/3ddoseReading)** & **[`PyiCOM`](https://github.com/thanhtaiphys/PyiCOM)** | `EGSnrc` `.3ddose` parser & Python implementation of the Elekta iCOM library |
+
+---
+
+### Technical Stack & Academic Dossier
+
+- **Clinical Systems:** Elekta Versa HD · Monaco · MOSAIQ · XVI · Varian Halcyon & TrueBeam · Eclipse · Oncentra Brachy · ArcCHECK · MapCHECK2 · Octavius 4D · MIM
+- **Monte Carlo & Scientific Computing:** `EGSnrc` (`BEAMnrc`, `DOSXYZnrc`, `egs_brachy`, `egs_mird`) · `TOPAS` / `TOPAS-nBio` · `PHITS` · Python (`pydicom`, `dicompyler-core`, `NumPy/SciPy`) · MATLAB · 3D Slicer
+- **Academic Dossier:** [Full CV & Credentials](https://thanhtaiduong.com/cv/) · [2-Page Academic Profile PDF](https://thanhtaiduong.com/files/thanh-tai-duong-academic-profile.pdf) · [Contact](https://thanhtaiduong.com/contact/)
