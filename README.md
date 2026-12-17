@@ -29,9 +29,25 @@ I am a **Therapeutic Medical Physicist** with **Jaeger Corporation** at **Spence
 
 ---
 
+### Flagship Open-Source Medical Physics Toolkits (CI-Verified · MIT Licensed)
+
+| Repository | Scientific Scope & Verified Citation | CI Status |
+| :--- | :--- | :---: |
+| **[`CBCT_Imaging_Analysis`](https://github.com/thanhtaiphys/CBCT_Imaging_Analysis)** | Vectorized Python NTCP (Logistic/LKB) & Schneider EAR modeling for daily MV-CBCT (*JACMP* 2025 `e70414`, DOI [`10.1002/acm2.70414`](https://doi.org/10.1002/acm2.70414) · Zenodo [`10.5281/zenodo.25294539`](https://doi.org/10.5281/zenodo.25294539)) | [![CI](https://github.com/thanhtaiphys/CBCT_Imaging_Analysis/actions/workflows/ci.yml/badge.svg)](https://github.com/thanhtaiphys/CBCT_Imaging_Analysis/actions/workflows/ci.yml) |
+| **[`3ddoseReading`](https://github.com/thanhtaiphys/3ddoseReading)** | CODATA 2022–verified Python parser, energy deposition calculator & 2D/1D visualizer for `EGSnrc`/`DOSXYZnrc` `.3ddose` Monte Carlo outputs | [![CI](https://github.com/thanhtaiphys/3ddoseReading/actions/workflows/ci.yml/badge.svg)](https://github.com/thanhtaiphys/3ddoseReading/actions/workflows/ci.yml) |
+| **[`DBSCAN_StepByStep_Analyzer`](https://github.com/thanhtaiphys/DBSCAN_StepByStep_Analyzer)** | Python package, CLI & GUI for `TOPAS-nBio` DNA damage phase-space (`.phsp`) DBSCAN & Step-by-Step microdosimetry scorers | [![CI](https://github.com/thanhtaiphys/DBSCAN_StepByStep_Analyzer/actions/workflows/ci.yml/badge.svg)](https://github.com/thanhtaiphys/DBSCAN_StepByStep_Analyzer/actions/workflows/ci.yml) |
+| **[`Biological-model-for-breast-cancer`](https://github.com/thanhtaiphys/Biological-model-for-breast-cancer)** | Self-contained radiobiological plan evaluation toolkit (EQD2, BED, gEUD, Empirical TCP, LKB NTCP, Paddick CI, ICRU-83 HI) & multi-center cohort analytics | [![CI](https://github.com/thanhtaiphys/Biological-model-for-breast-cancer/actions/workflows/ci.yml/badge.svg)](https://github.com/thanhtaiphys/Biological-model-for-breast-cancer/actions/workflows/ci.yml) |
+| **[`rt-workforce-planner`](https://github.com/thanhtaiphys/rt-workforce-planner)** | Interactive Global Radiotherapy Equipment & Medical Physics Workforce Planner (2025–2045), IPEM 2017 Hospital Staffing & Vietnam 2025 Regional Atlas ([Live App](https://thanhtaiduong.com/rt-workforce-planner/)) | [![CI](https://github.com/thanhtaiphys/rt-workforce-planner/actions/workflows/ci.yml/badge.svg)](https://github.com/thanhtaiphys/rt-workforce-planner/actions/workflows/ci.yml) |
+| **[`astro-2026-mim-dose-constraints`](https://github.com/thanhtaiphys/astro-2026-mim-dose-constraints)** | 42 scenario-specific ASTRO 2026 Appendix E3 DVH dose-constraint CSV templates (`634` constraints) for MIM 7.4.5 + automated schema validator | [![CI](https://github.com/thanhtaiphys/astro-2026-mim-dose-constraints/actions/workflows/ci.yml/badge.svg)](https://github.com/thanhtaiphys/astro-2026-mim-dose-constraints/actions/workflows/ci.yml) |
+| **[`An-open-Source-Software-for-Calculating-1D-Gamma-Index-in-Radiation-Therapy`](https://github.com/thanhtaiphys/An-open-Source-Software-for-Calculating-1D-Gamma-Index-in-Radiation-Therapy)** | Open-source 1D Gamma Index verification software — archival MATLAB GUI + Python AAPM TG-218 companion (*JKSUS* 2023, DOI [`10.1016/j.jksus.2023.102937`](https://doi.org/10.1016/j.jksus.2023.102937)) | [![CI](https://github.com/thanhtaiphys/An-open-Source-Software-for-Calculating-1D-Gamma-Index-in-Radiation-Therapy/actions/workflows/ci.yml/badge.svg)](https://github.com/thanhtaiphys/An-open-Source-Software-for-Calculating-1D-Gamma-Index-in-Radiation-Therapy/actions/workflows/ci.yml) |
+| **[`TCP_Parameter_Study`](https://github.com/thanhtaiphys/TCP_Parameter_Study)** | 4D TCP parameter-space radiobiological modeling for rectal cancer (*RPC* 2025, DOI [`10.1016/j.radphyschem.2025.112902`](https://doi.org/10.1016/j.radphyschem.2025.112902)) | Reference |
+
+---
+
 ### Featured Research Synthesis Guides & 3D Interactive Studios ([thanhtaiduong.com/research](https://thanhtaiduong.com/research/))
 
 - **[AI & Quantitative Physics for Adaptive Radiotherapy](https://thanhtaiduong.com/research/ai-adaptive-radiotherapy-physics/)** — Halcyon O-ring (*Physica Medica* 2026), Stratified Daily MV-CBCT NTCP/EAR (*JACMP* 2025 `e70414`), MLC Logfile QA & Leakage-Aware Quantum–Classical MRI (*Diagnostics* 2026)
+- **[Monte Carlo Simulation in Medical Physics (`EGSnrc`, `PHITS`, `TOPAS`)](https://thanhtaiduong.com/research/monte-carlo-simulation-medical-physics-egsnrc-phits-topas/)** — Clinical linac head modeling, `egs_brachy` beyond TG-43, and multiscale radiopharmaceutical dosimetry
 - **[Tổng quan Commissioning & QA LINAC/Halcyon chuẩn AAPM (Tiếng Việt)](https://thanhtaiduong.com/tu-van/commissioning-qa-linac-halcyon-aapm/)** — IAEA TRS-398 / AAPM TG-51, TG-142, TG-119, TG-218 & cộng đồng VMPC
 
 | Interactive Studio / Lab | Published Study | Live Browser Simulation |
@@ -41,20 +57,6 @@ I am a **Therapeutic Medical Physicist** with **Jaeger Corporation** at **Spence
 | **3D ¹⁷⁷Lu-PSMA RPT Studio** | *Frontiers in Oncology* 2025 (`1600821`) | [Pre-Treatment Dynamic PET & `egs_mird` 3D Studio](https://thanhtaiduong.com/3d-rpt/) |
 | **LINAC Head & Ion Chamber** | Clinical QA & TRS-398 / TG-51 | [LINAC Anatomy](https://thanhtaiduong.com/linac-anatomy/) · [Farmer Ion Chamber](https://thanhtaiduong.com/ion-chamber/) |
 | **Monte Carlo & QA Toolkits** | *RPOR* 2019 · *JKSUS* 2023 · *JACMP* 2025 (`e70414`) | [3D MC Transport](https://thanhtaiduong.com/mc-3d/) · [Phantom & Gamma QA](https://thanhtaiduong.com/phantom-viewer/) · [TCP/NTCP Lab](https://thanhtaiduong.com/radiobiology-tcp/) |
-
----
-
-### Flagship Open-Source Medical Physics Toolkits
-
-| Repository | Focus & Verified Citation |
-| :--- | :--- |
-| **[`astro-2026-mim-dose-constraints`](https://github.com/thanhtaiphys/astro-2026-mim-dose-constraints)** | Scenario-specific ASTRO 2026 Appendix E3 dose constraints for MIM 7.4.5 |
-| **[`rt-workforce-planner`](https://github.com/thanhtaiphys/rt-workforce-planner)** | Global Radiotherapy Equipment & Medical Physics Workforce Planner (2025–2045) & IPEM 2017 Calculator |
-| **[`CBCT_Imaging_Analysis`](https://github.com/thanhtaiphys/CBCT_Imaging_Analysis)** | Python NTCP & Schneider OED/EAR modeling toolkit for daily MV-CBCT (*JACMP* 2025 `e70414`, DOI `10.1002/acm2.70414`) |
-| **[`An-open-Source-Software-for-Calculating-1D-Gamma-Index-in-Radiation-Therapy`](https://github.com/thanhtaiphys/An-open-Source-Software-for-Calculating-1D-Gamma-Index-in-Radiation-Therapy)** | Published open-source 1D Gamma Index verification software (*JKSUS* 2023, DOI `10.1016/j.jksus.2023.102937`) |
-| **[`TCP_Parameter_Study`](https://github.com/thanhtaiphys/TCP_Parameter_Study)** | 4D TCP parameter-space radiobiological modeling for rectal cancer (*RPC* 2025, DOI `10.1016/j.radphyschem.2025.112902`) |
-| **[`DBSCAN_StepByStep_Analyzer`](https://github.com/thanhtaiphys/DBSCAN_StepByStep_Analyzer)** | Phase-space analyzer for `TOPAS-nBio` microdosimetry simulations |
-| **[`3ddoseReading`](https://github.com/thanhtaiphys/3ddoseReading)** & **[`PyiCOM`](https://github.com/thanhtaiphys/PyiCOM)** | `EGSnrc` `.3ddose` parser & Python implementation of the Elekta iCOM library |
 
 ---
 
